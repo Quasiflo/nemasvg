@@ -13,7 +13,7 @@
 "aqua:loeffel-io/ls-lint" = "2.3.2"        # Used for enforcing folder & file naming conventions
 "aqua:lycheeverse/lychee" = "0.24.2"       # Used for checking for dead links
 "aqua:koalaman/shellcheck" = "0.11.0"      # Used for linting shell scripts
-"aqua:mvdan/sh" = "3.14.1"                 # Used for linting & formatting shell scripts
+"aqua:mvdan/sh" = "3.15.0"                 # Used for linting & formatting shell scripts
 "github:kucherenko/jscpd" = "v5.4.3"       # Used for detecting code duplication
 "github:zizmorcore/zizmor" = "v1.33.1"     # Used for statically analyzing github actions
 "github:mongodb/kingfisher" = "v2.20.0"     # Used for checking for leaked credentials & secrets

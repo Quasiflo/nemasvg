@@ -2,7 +2,7 @@
 
 # Carve-outs for files that Renovate, Release-Please (and similar bots) commonly modify. Empty owners -> no automatic review request for these paths.
 CHANGELOG.md
-.github/workflows/release-please.yml
+.github/workflows/**
 .github/renovate.json5
 .config/rp-manifest.json
 .config/templatry.toml

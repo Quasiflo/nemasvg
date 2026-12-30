@@ -3,7 +3,7 @@
 [tools]
 #* Main
 "core:rust" = "1.101.0"
-"cargo:templatry" = "0.2.1" # Used for generating config files
+"cargo:templatry" = "0.2.2" # Used for generating config files
 #* Linting
 "aqua:jdx/hk" = "2.19.0"                    # Used for running linting, formatting & git hooks
 "aqua:mikefarah/yq" = "4.55.1"             # Used for validating & formatting JSON & toml parsing
